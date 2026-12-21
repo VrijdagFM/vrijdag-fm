@@ -710,7 +710,7 @@
         </button>
       </div>
       <div class="radio-status" id="radioStatus" role="status" aria-live="polite"></div>
-      <p class="radio-note"><b>Radyoyu Aç</b>'a basın; akışa o anki yerinden katılırsınız, herkes aynı parçayı aynı yerinden dinler. Elif, Lale ve Cuma her parçayı sırayla anons eder, yaklaşık her 6 parçada bir hikaye veya fıkra bölümü olur, müzik durmadan sürer; döngü bitince sıra yeniden karışır. Her saat başında 2-3 dakikalık haber bülteni (Elif veya Lale) akışı kesip verilir; haber bitince müzik o anki yerinden sürer. Duraklatıp devam ederseniz akışın o anki yerine dönersiniz. <b>Sonraki</b> düğmesi veya ilerleme çubuğu kişisel dinlemeye geçirir; ortak akışa dönmek için durdurup tekrar <b>Radyoyu Aç</b>'a basın. Canlı yayın başladığında canlı yayın kutusu burada kendiliğinden açılır.</p>
+      <p class="radio-note"><b>Radyoyu Aç</b>'a basın; akışa o anki yerinden katılırsınız, herkes aynı parçayı aynı yerinden dinler. Elif, Lale ve Cuma her parçayı sırayla anons eder, yaklaşık her 6 parçada bir hikaye veya fıkra bölümü olur, müzik durmadan sürer; döngü bitince sıra yeniden karışır. Her saat başında 2-3 dakikalık haber bülteni (Elif veya Lale) akışı kesip verilir; haber bitince müzik o anki yerinden sürer. Duraklatıp devam ederseniz akışın o anki yerine dönersiniz. <b>Sonraki</b> düğmesi veya ilerleme çubuğu kişisel dinlemeye geçirir; ortak akışa dönmek için durdurup tekrar <b>Radyoyu Aç</b>'a basın. Her gece <b>22.00–02.00</b> arasında akış <b>DJ Saati</b>'ne geçer. Canlı yayın başladığında canlı yayın kutusu burada kendiliğinden açılır.</p>
     </div>
     <!-- Canlı yayın kutusu: yayın kapalıyken gizli, canlıda herkese açık;
          sahibi logoya 5 dokunuş + PIN ile her zaman görebilir -->
@@ -913,6 +913,23 @@
     <p class="music-credit">Azeri taş plak kayıtları: Wikimedia Commons / Internet Archive 78rpm koleksiyonu (kamu malı). Türk dünyası kayıtları: Wikimedia Commons / Internet Archive 78rpm; CC lisanslı parçalarda sanatçı adı listede belirtilir — Geleneksel Özbek Müziği (yükleyen: Teddyboum123, CC BY-SA 3.0), Chirayliq — Kaxgar Kizi (CC BY-SA), O'tgan Kunlarim — Bahriev Shahruz (CC0).</p>
   </section>
 
+
+  <!-- DJ Saati: her gece 22.00-02.00, senkron akışta -->
+  <section class="music dj" aria-label="DJ Saati">
+    <div class="music-top">
+      <div class="music-kicker">
+        <svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+        DJ Saati · Her gece 22.00–02.00
+      </div>
+      <div class="music-loop"><b>53 parça</b> · yaklaşık 3 saat 10 dakika · her gece 22.00–02.00 senkron akışta</div>
+    </div>
+    <h2>Gece Ritmi: DJ Saati</h2>
+    <p class="music-desc">Her gece <b>22.00 ile 02.00 arasında</b> (Hollanda saati) Radyoyu Aç akışı DJ Saati'ne geçer: telifsiz DJ ve elektronik dans müzikleri, her parçadan önce <b>Elif</b>, <b>Lale</b> ve <b>Cuma</b> sırayla anons yapar. Sıra her gece tarihe göre yeniden karışır ama herkes için aynıdır; geç katılan parçanın o anki yerinden girer. Saat başı haber bülteni DJ akışını da keser, bitince DJ kaldığı yerden (saatin gösterdiği yerden) sürer. 02.00'den sonra normal akış devam eder. Aşağıdaki listeden istediğiniz parçaya dokunarak kişisel dinlemeyle de başlatabilirsiniz; anonsuyla birlikte baştan çalar.</p>
+    <p class="music-note">Her parçanın sanatçısı ve lisansı listede yazılıdır. <span class="nc-badge">NC</span> işaretli 2 parça <b>ticari olmayan</b> lisanslıdır: radyomuz şimdilik ticari olmadığı için çalınabilir; ileride reklam alırsak bu parçalar kaldırılacaktır.</p>
+    <div class="track-list" id="djTrackList"></div>
+    <p class="music-credit">DJ parçaları: Kevin MacLeod (incompetech.com) CC BY 4.0 ve Free Music Archive sanatçıları — Kevin MacLeod, 1000 Handz, TOMMASO CROCE, Partee Citee, Magenta Six, CXR ATK, TheFrenZ, ONO x ILLER, KV, Surf House Productions, TeknoAXE — Creative Commons lisanslarıyla (her parçanın lisansı yukarıda yazılıdır; NC = ticari olmayan kullanım).</p>
+  </section>
+
   <!-- Hikaye Saati -->
   <section class="hero" aria-label="Hikaye Saati">
     <div class="hero-top">
@@ -1060,6 +1077,7 @@
       <div><span>Taş plak:</span> <b>Internet Archive 78rpm koleksiyonu</b></div>
       <div><span>Azeri müziği:</span> <b>Cabbar Qaryağdı, Xan Şuşinski, Bala Melikyan, Sadıkov &amp; Gurban Pirimov — Wikimedia Commons / Internet Archive 78rpm, kamu malı</b></div>
       <div><span>Türk Dünyası:</span> <b>Karim Zokirov, Bahriev Shahruz (CC0), Geleneksel Özbek Müziği (Teddyboum123, CC BY-SA 3.0), M. Rakhmankulova, D. Nurmukhametova, Magafur Khismatullin, Kaxgar Kizi — Chirayliq (CC BY-SA) — Wikimedia Commons / Internet Archive 78rpm</b></div>
+      <div><span>DJ Saati:</span> <b>Her gece 22.00–02.00 · Kevin MacLeod (incompetech.com) CC BY 4.0 ve Free Music Archive DJ sanatçıları, Creative Commons (NC parçalar işaretli)</b></div>
       <div><span>İmza:</span> <b>VitesHub — made by C.Er</b></div>
     </div>
   </section>
@@ -2080,20 +2098,29 @@ var PROGRAMS = [
   { start:"18.00", host:"Elif, Lale ve Cuma", end:"20.00", name:"Oyun Havaları Saati", desc:"38 taş plak oyun havası: Kolbastı, Harmandalı, halay, karşılama, çiftetelli ve zeybek. Yukarıdaki bölümden her an başlatabilirsiniz." },
   { start:"20.00", host:"Lale", end:"21.00", name:"Gurbet Akşamı", desc:"Memleket türküleri, sohbet ve selamlar." },
   { start:"21.00", host:"Lale", end:"22.00", name:"Hikaye Saati — Akşam", desc:"Günün son hikayesi: gurbet ve çocuk hikayeleri." },
-  { start:"22.00", host:"Lale", end:"24.00", name:"Gece Sakinliği", desc:"Sakin müzik ve gece hikayeleriyle kapanış." }
+  { start:"22.00", host:"Elif, Lale ve Cuma", end:"26.00", name:"DJ Saati", desc:"Telifsiz DJ ve elektronik dans müzikleri; her gece sıra yeniden karışır, herkes aynı parçayı aynı yerinden dinler. Saat başı haber DJ akışını da keser." },
+  { start:"02.00", host:"Lale", end:"07.00", name:"Gece Sakinliği", desc:"Sakin müzik ve gece hikayeleriyle kapanış." }
 ];
 function progMinutes(t){ var p = t.split("."); return parseInt(p[0],10) * 60 + parseInt(p[1],10); }
 function currentProgramIdx(now){
   var m = now.getHours() * 60 + now.getMinutes();
   for(var i=0;i<PROGRAMS.length;i++){
-    if(m >= progMinutes(PROGRAMS[i].start) && m < progMinutes(PROGRAMS[i].end)) return i;
+    var s = progMinutes(PROGRAMS[i].start), e = progMinutes(PROGRAMS[i].end);
+    var mm = (e > 1440 && m < e - 1440) ? m + 1440 : m;
+    if(mm >= s && mm < e) return i;
   }
   return -1;
+}
+function progEndLabel(t){
+  var m = progMinutes(t);
+  if(m <= 1440) return t;
+  m -= 1440;
+  return ("0" + Math.floor(m / 60)).slice(-2) + "." + ("0" + (m % 60)).slice(-2);
 }
 function renderSchedule(){
   $("progList").innerHTML = PROGRAMS.map(function(p, i){
     return '<div class="prog" data-prog="' + i + '">' +
-      '<div class="prog-time">' + p.start + '<small>' + p.end + '\'e kadar</small></div>' +
+      '<div class="prog-time">' + p.start + '<small>' + progEndLabel(p.end) + '\'e kadar</small></div>' +
       '<div class="prog-body"><div class="prog-name">' + esc(p.name) + '</div>' +
       '<div class="prog-host">Spiker: ' + esc(p.host) + '</div>' +
       '<div class="prog-desc">' + esc(p.desc) + '</div></div>' +
@@ -2905,6 +2932,108 @@ function syncDunyaList(){
   });
 }
 
+/* ================= DJ Saati ================= */
+/* Her gece 22.00-02.00 (Europe/Amsterdam) DJ Saati: telifsiz
+   DJ/elektronik parçalar havuzundan o geceye özel, tarihten
+   türetilen tohumla karışmış sıra herkes için aynı çalar.
+   DJ parçaları gündüz döngüsüne girmez; saat başı haber DJ
+   akışını da keser, bitince DJ o anki yerinden sürer.
+   NC işaretli parçalar ticari yayında kaldırılmalıdır. */
+var DJ_TRACKS = [
+  { name:"EDM Detection Mode", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"6:05", file:"assets/dj-01-edm-detection-mode.mp3", presenter:"Elif", anons:"assets/anons-dj-01.mp3" },
+  { name:"Dance Monster", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:20", file:"assets/dj-02-dance-monster.mp3", presenter:"Lale", anons:"assets/anons-dj-02.mp3" },
+  { name:"Ethernight Club", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"5:05", file:"assets/dj-03-ethernight-club.mp3", presenter:"Cuma", anons:"assets/anons-dj-03.mp3" },
+  { name:"Raving Energy", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"4:27", file:"assets/dj-04-raving-energy.mp3", presenter:"Elif", anons:"assets/anons-dj-04.mp3" },
+  { name:"Club Diver", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"2:25", file:"assets/dj-05-club-diver.mp3", presenter:"Lale", anons:"assets/anons-dj-05.mp3" },
+  { name:"Disco con Tutti", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:56", file:"assets/dj-06-disco-con-tutti.mp3", presenter:"Cuma", anons:"assets/anons-dj-06.mp3" },
+  { name:"Neon Laser Horizon", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"2:58", file:"assets/dj-07-neon-laser-horizon.mp3", presenter:"Elif", anons:"assets/anons-dj-07.mp3" },
+  { name:"Delightful D", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:04", file:"assets/dj-08-delightful-d.mp3", presenter:"Lale", anons:"assets/anons-dj-08.mp3" },
+  { name:"Blippy Trance", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"2:00", file:"assets/dj-09-blippy-trance.mp3", presenter:"Cuma", anons:"assets/anons-dj-09.mp3" },
+  { name:"Hyperfun", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:53", file:"assets/dj-10-hyperfun.mp3", presenter:"Elif", anons:"assets/anons-dj-10.mp3" },
+  { name:"Voltaic", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:16", file:"assets/dj-11-voltaic.mp3", presenter:"Lale", anons:"assets/anons-dj-11.mp3" },
+  { name:"Cascada", sub:"1000 Handz · House · CC BY 4.0", dur:"2:41", file:"assets/dj-12-cascada.mp3", presenter:"Cuma", anons:"assets/anons-dj-12.mp3" },
+  { name:"House U", sub:"1000 Handz · House · CC BY 4.0", dur:"3:45", file:"assets/dj-13-house-u.mp3", presenter:"Elif", anons:"assets/anons-dj-13.mp3" },
+  { name:"Dance Dance", sub:"1000 Handz · Dance · CC BY 4.0", dur:"1:58", file:"assets/dj-14-dance-dance.mp3", presenter:"Lale", anons:"assets/anons-dj-14.mp3" },
+  { name:"Take You Higher", sub:"1000 Handz · House · CC BY 4.0", dur:"3:02", file:"assets/dj-15-take-you-higher.mp3", presenter:"Cuma", anons:"assets/anons-dj-15.mp3" },
+  { name:"Let's Bounce", sub:"1000 Handz · House · CC BY 4.0", dur:"2:37", file:"assets/dj-16-let-s-bounce.mp3", presenter:"Elif", anons:"assets/anons-dj-16.mp3" },
+  { name:"Decades", sub:"1000 Handz · Dance · CC BY 4.0", dur:"2:14", file:"assets/dj-17-decades.mp3", presenter:"Lale", anons:"assets/anons-dj-17.mp3" },
+  { name:"Horizon", sub:"1000 Handz · House · CC BY 4.0", dur:"2:52", file:"assets/dj-18-horizon.mp3", presenter:"Cuma", anons:"assets/anons-dj-18.mp3" },
+  { name:"Fresh Flowers", sub:"1000 Handz · House · CC BY 4.0", dur:"2:16", file:"assets/dj-19-fresh-flowers.mp3", presenter:"Elif", anons:"assets/anons-dj-19.mp3" },
+  { name:"Summertime Forever", sub:"TOMMASO CROCE · House · CC BY 4.0", dur:"9:44", file:"assets/dj-20-summertime-forever.mp3", presenter:"Lale", anons:"assets/anons-dj-20.mp3" },
+  { name:"Ragazzetta Beach", sub:"TOMMASO CROCE · House · CC BY 4.0", dur:"9:18", file:"assets/dj-21-ragazzetta-beach.mp3", presenter:"Cuma", anons:"assets/anons-dj-21.mp3" },
+  { name:"Acid Test", sub:"TOMMASO CROCE · Techno · CC BY 4.0", dur:"7:09", file:"assets/dj-22-acid-test.mp3", presenter:"Elif", anons:"assets/anons-dj-22.mp3" },
+  { name:"Upbeat", sub:"Partee Citee · Dance · CC BY 4.0", dur:"1:32", file:"assets/dj-23-upbeat.mp3", presenter:"Lale", anons:"assets/anons-dj-23.mp3" },
+  { name:"Heavy Magenta 1", sub:"Magenta Six · Dance · CC BY 4.0", dur:"3:01", file:"assets/dj-24-heavy-magenta-1.mp3", presenter:"Cuma", anons:"assets/anons-dj-24.mp3" },
+  { name:"Klatch", sub:"CXR ATK · Techno · CC0", dur:"2:57", file:"assets/dj-25-klatch.mp3", presenter:"Elif", anons:"assets/anons-dj-25.mp3" },
+  { name:"Comms", sub:"CXR ATK · Techno · CC0", dur:"3:09", file:"assets/dj-26-comms.mp3", presenter:"Lale", anons:"assets/anons-dj-26.mp3" },
+  { name:"Move to the groove", sub:"TheFrenZ · House · CC BY-NC 4.0 · NC", dur:"3:32", file:"assets/dj-27-move-to-the-groove.mp3", presenter:"Cuma", anons:"assets/anons-dj-27.mp3" },
+  { name:"Never Letting Go (feat. ILLER)", sub:"ONO x ILLER · House · CC BY-NC 4.0 · NC", dur:"4:16", file:"assets/dj-28-never-letting-go-feat-iller.mp3", presenter:"Elif", anons:"assets/anons-dj-28.mp3" },
+  { name:"Who Likes to Party", sub:"Kevin MacLeod · Dance · CC BY 4.0", dur:"4:17", file:"assets/dj-29-who-likes-to-party.mp3", presenter:"Elif", anons:"assets/anons-dj-29.mp3" },
+  { name:"Town", sub:"KV · Electro House · CC BY 4.0", dur:"2:12", file:"assets/dj-30-town.mp3", presenter:"Lale", anons:"assets/anons-dj-30.mp3" },
+  { name:"Electrodoodle", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"2:46", file:"assets/dj-31-electrodoodle.mp3", presenter:"Cuma", anons:"assets/anons-dj-31.mp3" },
+  { name:"Sunny Holidays", sub:"Surf House Productions · Tropical House · CC BY 4.0", dur:"4:05", file:"assets/dj-32-sunny-holidays.mp3", presenter:"Elif", anons:"assets/anons-dj-32.mp3" },
+  { name:"Cut and Run", sub:"Kevin MacLeod · Electronic/Club · CC BY 4.0", dur:"3:35", file:"assets/dj-33-cut-and-run.mp3", presenter:"Lale", anons:"assets/anons-dj-33.mp3" },
+  { name:"Funky Love Disco Pump", sub:"TeknoAXE · Electro/Disco · CC BY 4.0", dur:"4:31", file:"assets/dj-34-funky-love-disco-pump.mp3", presenter:"Cuma", anons:"assets/anons-dj-34.mp3" },
+  { name:"Enter the Party", sub:"Kevin MacLeod · Dance · CC BY 4.0", dur:"3:08", file:"assets/dj-35-enter-the-party.mp3", presenter:"Elif", anons:"assets/anons-dj-35.mp3" },
+  { name:"Synapse", sub:"KV · Deep House · CC BY 4.0", dur:"2:05", file:"assets/dj-36-synapse.mp3", presenter:"Lale", anons:"assets/anons-dj-36.mp3" },
+  { name:"Stringed Disco", sub:"Kevin MacLeod · Disco · CC BY 4.0", dur:"2:55", file:"assets/dj-37-stringed-disco.mp3", presenter:"Cuma", anons:"assets/anons-dj-37.mp3" },
+  { name:"Werq", sub:"Kevin MacLeod · Dance/Electronic · CC BY 4.0", dur:"2:42", file:"assets/dj-38-werq.mp3", presenter:"Elif", anons:"assets/anons-dj-38.mp3" },
+  { name:"Electro Cabello", sub:"Kevin MacLeod · Electronic/DJ · CC BY 4.0", dur:"3:11", file:"assets/dj-39-electro-cabello.mp3", presenter:"Lale", anons:"assets/anons-dj-39.mp3" },
+  { name:"Breath", sub:"KV · French House · CC BY 4.0", dur:"2:04", file:"assets/dj-40-breath.mp3", presenter:"Cuma", anons:"assets/anons-dj-40.mp3" },
+  { name:"Sunflower Dance Party", sub:"Kevin MacLeod · Dance · CC BY 4.0", dur:"5:44", file:"assets/dj-41-sunflower-dance-party.mp3", presenter:"Elif", anons:"assets/anons-dj-41.mp3" },
+  { name:"Epic Pop Dance", sub:"TeknoAXE · EDM/Dance · CC BY 4.0", dur:"3:51", file:"assets/dj-42-epic-pop-dance.mp3", presenter:"Lale", anons:"assets/anons-dj-42.mp3" },
+  { name:"Groove Grove", sub:"Kevin MacLeod · Funk/Dance · CC BY 4.0", dur:"3:26", file:"assets/dj-43-groove-grove.mp3", presenter:"Cuma", anons:"assets/anons-dj-43.mp3" },
+  { name:"Arena", sub:"KV · French House · CC BY 4.0", dur:"1:49", file:"assets/dj-44-arena.mp3", presenter:"Elif", anons:"assets/anons-dj-44.mp3" },
+  { name:"Funkorama", sub:"Kevin MacLeod · Funk/Dance · CC BY 4.0", dur:"3:21", file:"assets/dj-45-funkorama.mp3", presenter:"Lale", anons:"assets/anons-dj-45.mp3" },
+  { name:"Show Your Moves", sub:"Kevin MacLeod · Electronic/Dance · CC BY 4.0", dur:"3:35", file:"assets/dj-46-show-your-moves.mp3", presenter:"Cuma", anons:"assets/anons-dj-46.mp3" },
+  { name:"Stepping Along The Sky", sub:"TeknoAXE · Drum & Bass · CC BY 4.0", dur:"4:28", file:"assets/dj-47-stepping-along-the-sky.mp3", presenter:"Elif", anons:"assets/anons-dj-47.mp3" },
+  { name:"Pixelland", sub:"Kevin MacLeod · Chiptune/Electronic · CC BY 4.0", dur:"3:54", file:"assets/dj-48-pixelland.mp3", presenter:"Lale", anons:"assets/anons-dj-48.mp3" },
+  { name:"Voxel Revolution", sub:"Kevin MacLeod · Chiptune/Electronic · CC BY 4.0", dur:"2:10", file:"assets/dj-49-voxel-revolution.mp3", presenter:"Cuma", anons:"assets/anons-dj-49.mp3" },
+  { name:"Eighties Action", sub:"Kevin MacLeod · Electronic · CC BY 4.0", dur:"2:51", file:"assets/dj-50-eighties-action.mp3", presenter:"Elif", anons:"assets/anons-dj-50.mp3" },
+  { name:"Hackbeat", sub:"Kevin MacLeod · Electronic · CC BY 4.0", dur:"4:02", file:"assets/dj-51-hackbeat.mp3", presenter:"Lale", anons:"assets/anons-dj-51.mp3" },
+  { name:"Digital Lemonade", sub:"Kevin MacLeod · Electronic · CC BY 4.0", dur:"3:00", file:"assets/dj-52-digital-lemonade.mp3", presenter:"Cuma", anons:"assets/anons-dj-52.mp3" },
+  { name:"Dub Feral", sub:"Kevin MacLeod · Dub/Electronic · CC BY 4.0", dur:"3:53", file:"assets/dj-53-dub-feral.mp3", presenter:"Elif", anons:"assets/anons-dj-53.mp3" }
+];
+var DJ_OFFSET = TAS_TRACKS.length + TRACKS.length + CC_TRACKS.length + DUNYA_TRACKS.length;
+function renderDjList(){
+  $("djTrackList").innerHTML = DJ_TRACKS.map(function(t, i){
+    var active = radioStarted && radioIdx === DJ_OFFSET + i;
+    return '<button class="track' + (active ? " active" : "") + '" data-dj-track="' + i + '"' +
+      ' aria-label="' + esc(t.name) + ' parçasını anonsuyla çal">' +
+      '<span class="track-num">' + (active && radioPlaying
+        ? '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>'
+        : (i + 1)) + '</span>' +
+      '<span class="track-body"><span class="track-name">' + esc(t.name) + '</span>' +
+      '<span class="track-sub" style="display:block">' + esc(t.sub) +
+      ' · anons: ' + t.presenter + '</span></span>' +
+      '<span class="track-dur">' + t.dur + '</span></button>';
+  }).join("");
+  Array.prototype.forEach.call($("djTrackList").children, function(btn){
+    btn.addEventListener("click", function(){
+      var i = parseInt(btn.getAttribute("data-dj-track"), 10);
+      if(radioStarted && radioIdx === DJ_OFFSET + i && radioPlaying){ pauseRadio(); return; }
+      playRadioTrack(DJ_OFFSET + i);
+      $("radioBox").scrollIntoView({ behavior:"smooth", block:"center" });
+    });
+  });
+}
+function syncDjList(){
+  if(!$("djTrackList") || typeof RADIO_TRACKS === "undefined") return;
+  var dw = newsWindowAt(Date.now() / 1000) ? null : djWindowAt(Date.now() / 1000);
+  var displayIdx = radioStarted ? radioIdx
+    : (dw ? dw.segment.idx
+      : (newsWindowAt(Date.now() / 1000) ? -1
+        : radioTimelineAt(Date.now() / 1000).segment.idx));
+  Array.prototype.forEach.call($("djTrackList").children, function(btn){
+    var i = parseInt(btn.getAttribute("data-dj-track"), 10);
+    var active = displayIdx === DJ_OFFSET + i;
+    btn.classList.toggle("active", active);
+    btn.querySelector(".track-num").innerHTML = (active && radioPlaying)
+      ? '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>'
+      : (i + 1);
+  });
+}
+
 var RADIO_TRACKS = TAS_TRACKS.map(function(t, i){
   return { name:t.name, sub:tasSub(t) + " · Taş Plak", dur:t.dur, file:t.file,
     presenter:TAS_PRESENTERS[i],
@@ -2920,6 +3049,9 @@ var RADIO_TRACKS = TAS_TRACKS.map(function(t, i){
 })).concat(DUNYA_TRACKS.map(function(t){
   return { name:t.name, sub:t.sub + " · Azeri ve Türk Dünyası", dur:t.dur, file:t.file,
     presenter:t.presenter, anons:t.anons };
+})).concat(DJ_TRACKS.map(function(t){
+  return { name:t.name, sub:t.sub + " · DJ Saati", dur:t.dur, file:t.file,
+    presenter:t.presenter, anons:t.anons, dj:true };
 }));
 
 /* ================= Senkron radyo akışı =================
@@ -2962,7 +3094,8 @@ var RADIO_TRACK_DURATIONS = [
   117.71, 168.59, 233.04, 92.71, 184.84, 225.02, 235.81, 298.45,
   242.42, 246.75, 192.73, 140.93, 423.05, 777.61, 286.04, 199.39,
   184.30, 372.63, 166.49, 200.04, 157.28, 176.22, 129.98,
-  383.01, 182.54, 179.59, 156.28, 161.82, 153.29, 331.78
+  383.01, 182.54, 179.59, 156.28, 161.82, 153.29, 331.78,
+  /* DJ_DUR_RADIO_TRACK_DURATIONS */ 365.62, 200.07, 305.64, 267.54, 145.62, 236.29, 178.50, 184.00, 120.01, 233.26, 196.00, 161.23, 225.46, 118.20, 182.86, 157.13, 134.27, 172.51, 136.15, 584.47, 558.19, 429.65, 92.00, 181.22, 177.76, 189.75, 212.31, 256.88, 257.44, 131.50, 166.00, 245.13, 214.77, 271.15, 188.00, 124.87, 174.97, 162.24, 190.77, 123.87, 344.44, 230.79, 205.71, 108.83, 201.39, 215.29, 268.04, 233.74, 129.84, 170.91, 242.23, 180.00, 233.14
 ];
 var RADIO_ANONS_DURATIONS = [
   14.72, 13.52, 10.52, 14.36, 10.48, 12.04, 11.56, 12.20,
@@ -2976,7 +3109,8 @@ var RADIO_ANONS_DURATIONS = [
   9.18, 7.34, 7.70, 7.22, 7.14, 7.82, 9.46, 7.78,
   7.42, 7.50, 7.14, 6.26, 8.14, 6.70, 7.42, 8.18,
   8.06, 7.10, 8.54, 8.06, 8.14, 9.86, 6.86, 6.70,
-  7.06, 8.18, 5.38, 5.50, 5.62, 6.02, 7.98, 5.58, 5.74, 4.02, 4.30, 4.34, 4.94, 4.54
+  7.06, 8.18, 5.38, 5.50, 5.62, 6.02, 7.98, 5.58, 5.74, 4.02, 4.30, 4.34, 4.94, 4.54,
+  /* DJ_DUR_RADIO_ANONS_DURATIONS */ 7.44, 7.52, 7.08, 7.00, 7.52, 7.28, 7.36, 8.64, 7.12, 6.76, 7.40, 6.92, 6.64, 7.44, 7.00, 6.76, 7.48, 6.28, 6.64, 8.08, 7.28, 6.92, 7.40, 7.28, 6.92, 8.12, 6.56, 8.32, 7.00, 7.00, 7.12, 7.12, 8.08, 7.52, 6.92, 6.96, 7.32, 6.28, 8.32, 5.76, 7.28, 8.28, 6.76, 5.96, 7.44, 6.88, 7.24, 7.60, 7.32, 7.16, 7.44, 7.04, 6.84
 ];
 var RADIO_STORY_DURATIONS = [
   62.68, 54.16, 60.60, 59.00, 53.76, 68.12, 62.84, 66.88,
@@ -3027,7 +3161,7 @@ function buildRadioOrder(cycle){
      aynı spiker üst üste gelmez. */
   var rand = radioSeededRandom((cycle ^ 0x9e3779b9) >>> 0);
   var pools = { Elif: [], Lale: [], Cuma: [] };
-  RADIO_TRACKS.forEach(function(t, i){ pools[t.presenter].push(i); });
+  RADIO_TRACKS.forEach(function(t, i){ if(!t.dj) pools[t.presenter].push(i); });
   RADIO_PRESENTER_ORDER.forEach(function(name){
     var a = pools[name];
     for(var i = a.length - 1; i > 0; i--){
@@ -3154,6 +3288,86 @@ function radioTimelineAt(epochSec){
     offset:last.dur, remaining:0, segStartEpoch:epochSec - last.dur };
 }
 
+
+/* ================= DJ Saati penceresi =================
+   Her gece 22.00-02.00 Europe/Amsterdam: DJ havuzu, gecenin
+   tarihinden türetilen tohumla karışır; herkes aynı sırayı
+   aynı saniyeden duyar. Haber kesintisi DJ'yi de keser;
+   DJ saati duvar saatine bağlıdır, haber bitince DJ o anki
+   yerinden sürer. Pencere bitince normal akışa dönülür. */
+var DJ_WINDOW_SEC = 4 * 3600;
+function amsterdamParts(epochSec){
+  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone:"Europe/Amsterdam",
+    year:"numeric", month:"2-digit", day:"2-digit",
+    hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:false });
+  var p = {};
+  fmt.formatToParts(new Date(epochSec * 1000)).forEach(function(x){ p[x.type] = x.value; });
+  return { y:+p.year, mo:+p.month, d:+p.day, h:(+p.hour) % 24, mi:+p.minute, s:+p.second };
+}
+function djNightInfo(epochSec){
+  var p = amsterdamParts(epochSec);
+  var secOfDay = p.h * 3600 + p.mi * 60 + p.s;
+  var y = p.y, mo = p.mo, d = p.d, elapsed;
+  if(p.h >= 22){ elapsed = secOfDay - 22 * 3600; }
+  else if(p.h < 2){
+    elapsed = 2 * 3600 + secOfDay;
+    var prev = new Date(Date.UTC(y, mo - 1, d) - 86400000);
+    y = prev.getUTCFullYear(); mo = prev.getUTCMonth() + 1; d = prev.getUTCDate();
+  } else return null;
+  if(elapsed >= DJ_WINDOW_SEC) return null;
+  return { seed:(y * 10000 + mo * 100 + d) >>> 0, elapsed:elapsed,
+    nightKey:y + "-" + mo + "-" + d };
+}
+function buildDjSegments(seed){
+  var rand = radioSeededRandom((seed ^ 0x51ab3f9d) >>> 0);
+  var order = DJ_TRACKS.map(function(t, i){ return DJ_OFFSET + i; });
+  for(var i = order.length - 1; i > 0; i--){
+    var j = Math.floor(rand() * (i + 1));
+    var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+  var segments = [];
+  order.forEach(function(idx, pos){
+    var t = RADIO_TRACKS[idx];
+    segments.push({ kind:"anons", idx:idx, pos:pos, storyIdx:-1, dj:true,
+      presenter:t.presenter, title:t.name, sub:t.sub,
+      file:t.anons, dur:RADIO_ANONS_DURATIONS[idx] });
+    segments.push({ kind:"track", idx:idx, pos:pos, storyIdx:-1, dj:true,
+      presenter:t.presenter, title:t.name, sub:t.sub,
+      file:t.file, dur:RADIO_TRACK_DURATIONS[idx] });
+  });
+  return segments;
+}
+function djWindowAt(epochSec){
+  var info = djNightInfo(epochSec);
+  if(!info) return null;
+  var segments = buildDjSegments(info.seed);
+  var rem = info.elapsed;
+  for(var i = 0; i < segments.length; i++){
+    var seg = segments[i];
+    if(rem < seg.dur){
+      return { nightKey:info.nightKey, seed:info.seed, segments:segments,
+        segPos:i, segment:seg, offset:rem, remaining:seg.dur - rem,
+        segStartEpoch:epochSec - rem };
+    }
+    rem -= seg.dur;
+  }
+  return null; /* havuz pencereden önce bitti: normal akış sürer */
+}
+var djActive = false;
+var djNightKey = null;
+function startDjSegment(dw){
+  newsActive = false;
+  newsHourStart = null;
+  djActive = true;
+  djNightKey = dw.nightKey;
+  loadSegmentList(dw.segments, dw.segPos, dw.offset, dw.segStartEpoch, -2);
+}
+function endDjSegment(){
+  djActive = false;
+  djNightKey = null;
+  joinSyncedRadio();
+}
+
 var radioAudio = new Audio();
 radioAudio.preload = "none";
 var radioSegments = [];      /* çalan döngünün bölümleri */
@@ -3189,6 +3403,7 @@ function setRadioStatus(text){ $("radioStatus").textContent = text || ""; }
 function radioCurrentKey(){
   if(!(radioStarted && radioSegment)) return null;
   if(radioSegment.kind === "news") return "news:" + newsHourStart;
+  if(djActive) return "dj:" + djNightKey + ":" + radioSegPos + ":" + radioSegment.kind + ":" + radioSegment.idx;
   return radioCycle + ":" + radioSegPos + ":" + radioSegment.kind + ":" +
     radioSegment.idx + ":" + radioSegment.storyIdx;
 }
@@ -3230,6 +3445,7 @@ function radioSegmentLabel(seg, playing){
     (STORIES[seg.storyIdx].cat === "Fıkralar" ? "Fıkra Saati" : "Hikaye Saati");
   if(seg.kind === "ident") return seg.presenter + " ile Vrijdag FM - Cuma FM";
   if(seg.kind === "news") return "Şu an yayında · Saat başı haberler";
+  if(seg.dj) return seg.kind === "anons" ? seg.presenter + " sunuyor · DJ Saati" : "Şu an yayında · DJ Saati";
   return "Şu an çalıyor";
 }
 function updateRadioProgress(){
@@ -3243,9 +3459,13 @@ function updateRadioProgress(){
       isFinite(radioAudio.duration) && radioAudio.duration > 0;
   } else {
     var nw = newsWindowAt(Date.now() / 1000);
+    var dw = nw ? null : djWindowAt(Date.now() / 1000);
     if(nw){
       elapsed = nw.offset;
       duration = nw.duration;
+    } else if(dw){
+      elapsed = dw.offset;
+      duration = dw.segment.dur;
     } else {
       var tl = radioTimelineAt(Date.now() / 1000);
       elapsed = tl.offset;
@@ -3270,8 +3490,12 @@ function updateRadioUI(){
     label = radioSegmentLabel(seg, radioPlaying);
   } else {
     var nw = newsWindowAt(Date.now() / 1000);
+    var dw = nw ? null : djWindowAt(Date.now() / 1000);
     if(nw){
       seg = newsSegmentFor(nw);
+      label = radioSegmentLabel(seg, true);
+    } else if(dw){
+      seg = dw.segment;
       label = radioSegmentLabel(seg, true);
     } else {
       var tl = radioTimelineAt(Date.now() / 1000);
@@ -3322,6 +3546,7 @@ function updateRadioUI(){
   updateRadioProgress();
   syncCcList();
   syncDunyaList();
+  syncDjList();
 }
 function stopOtherAudioForRadio(){
   /* Hikaye/anons/müzik listeleri/arka fon ile aynı anda çalmasın */
@@ -3381,17 +3606,26 @@ function radioStatusForSegment(seg){
     return "Haberler — " + seg.presenter +
       " · saat başı haber bülteni, bitince müzik akışı sürer.";
   }
+  if(seg.dj){
+    return "DJ Saati: " + seg.title +
+      " · her gece 22.00-02.00, herkes aynı parçayı aynı yerinden dinliyor.";
+  }
   return radioSynced
     ? "Canlı radyo akışı: " + seg.title +
       " · herkes aynı parçayı aynı yerinden dinliyor."
     : "Çalıyor: " + seg.title + " · kişisel dinleme.";
 }
 function loadRadioSegment(cycle, segPos, offset, segStartEpoch){
+  djActive = false;
+  djNightKey = null;
+  loadSegmentList(buildRadioSegments(cycle), segPos, offset, segStartEpoch, cycle);
+  radioOrder = radioSegmentCache.order;
+}
+function loadSegmentList(segments, segPos, offset, segStartEpoch, cycle){
   newsActive = false;
   newsHourStart = null;
   radioCycle = cycle;
-  radioSegments = buildRadioSegments(cycle);
-  radioOrder = radioSegmentCache.order;
+  radioSegments = segments;
   radioSegPos = ((segPos % radioSegments.length) + radioSegments.length) %
     radioSegments.length;
   radioSegment = radioSegments[radioSegPos];
@@ -3434,6 +3668,11 @@ function joinSyncedRadio(){
     startRadioSyncTimer();
     return;
   }
+  var dw = djWindowAt(now);
+  if(dw){
+    if(dw.remaining < 1.2) dw = djWindowAt(now + dw.remaining + 0.05);
+    if(dw){ startDjSegment(dw); startRadioSyncTimer(); return; }
+  }
   var tl = radioTimelineAt(now);
   if(tl.remaining < 1.2) tl = radioTimelineAt(now + tl.remaining + 0.05);
   loadRadioSegment(tl.cycle, tl.segPos, tl.offset, tl.segStartEpoch);
@@ -3453,6 +3692,25 @@ function syncRadioToTimeline(force){
       applyRadioSeek(nw.offset);
       updateRadioProgress();
     }
+    return;
+  }
+  var dw = djWindowAt(nowSec);
+  if(dw && !djActive){ startDjSegment(dw); return; }
+  if(djActive){
+    if(!dw){ endDjSegment(); return; }
+    if(dw.nightKey === djNightKey && dw.segPos === radioSegPos){
+      if(radioAudio.readyState >= 2 &&
+         Math.abs(radioAudio.currentTime - dw.offset) > 3){
+        applyRadioSeek(dw.offset);
+        updateRadioProgress();
+      }
+      return;
+    }
+    if(!force && radioSegStartEpoch != null &&
+       dw.segStartEpoch < radioSegStartEpoch - 1 &&
+       radioSegStartEpoch - dw.segStartEpoch < 20) return;
+    if(dw.remaining < 1.2) dw = djWindowAt(nowSec + dw.remaining + 0.05);
+    if(dw) startDjSegment(dw); else endDjSegment();
     return;
   }
   var tl = radioTimelineAt(nowSec);
@@ -3476,6 +3734,7 @@ function syncRadioToTimeline(force){
 }
 function advanceRadioSegment(){
   if(newsActive){ endNewsSegment(); return; }
+  if(djActive && radioSynced){ syncRadioToTimeline(true); return; }
   var nextPos = radioSegPos + 1;
   var nextCycle = radioCycle;
   var nextStart = radioSegStartEpoch != null && radioSegment
@@ -3484,15 +3743,21 @@ function advanceRadioSegment(){
     nextPos = 0;
     nextCycle = radioCycle + 1;
   }
-  loadRadioSegment(nextCycle, nextPos, 0, nextStart);
+  if(radioCycle === -2){
+    loadSegmentList(radioSegments, nextPos, 0, nextStart, -2);
+  } else {
+    loadRadioSegment(nextCycle, nextPos, 0, nextStart);
+  }
 }
 function skipToNextTrackSegment(){
   for(var i = radioSegPos + 1; i < radioSegments.length; i++){
     if(radioSegments[i].kind === "anons"){
-      loadRadioSegment(radioCycle, i, 0, null);
+      if(radioCycle === -2) loadSegmentList(radioSegments, i, 0, null, -2);
+      else loadRadioSegment(radioCycle, i, 0, null);
       return;
     }
   }
+  if(radioCycle === -2){ loadSegmentList(radioSegments, 0, 0, null, -2); return; }
   var segments = buildRadioSegments(radioCycle + 1);
   for(var j = 0; j < segments.length; j++){
     if(segments[j].kind === "anons"){
@@ -3512,6 +3777,25 @@ function playRadio(){
   joinSyncedRadio();
 }
 function playRadioTrack(idx){
+  if(idx >= DJ_OFFSET){
+    var segs = [];
+    DJ_TRACKS.forEach(function(t, i){
+      var gi = DJ_OFFSET + i, rt = RADIO_TRACKS[gi];
+      segs.push({ kind:"anons", idx:gi, pos:i, storyIdx:-1, dj:true,
+        presenter:rt.presenter, title:rt.name, sub:rt.sub,
+        file:rt.anons, dur:RADIO_ANONS_DURATIONS[gi] });
+      segs.push({ kind:"track", idx:gi, pos:i, storyIdx:-1, dj:true,
+        presenter:rt.presenter, title:rt.name, sub:rt.sub,
+        file:rt.file, dur:RADIO_TRACK_DURATIONS[gi] });
+    });
+    radioSynced = false;
+    radioStarted = true;
+    djActive = false; djNightKey = null;
+    clearRadioSyncTimer();
+    stopOtherAudioForRadio();
+    loadSegmentList(segs, (idx - DJ_OFFSET) * 2, 0, null, -2);
+    return;
+  }
   /* Listeden seçilen parça kişisel dinlemedir: anonsuyla
      baştan çalar, akış o döngünün sırasıyla sürer. Ortak
      akışa dönmek için Durdurup Radyoyu Aç'a basılır. */
@@ -3574,6 +3858,8 @@ function stopRadio(){
   radioSynced = true;
   newsActive = false;
   newsHourStart = null;
+  djActive = false;
+  djNightKey = null;
   clearRadioWatchdog();
   clearRadioSyncTimer();
   radioGen++;
@@ -3605,6 +3891,7 @@ function nextRadio(){
     newsActive = false;
     newsHourStart = null;
   }
+  djActive = false; djNightKey = null;
   enterPersonalRadio();
   skipToNextTrackSegment();
 }
@@ -3626,14 +3913,17 @@ function prevRadio(){
     updateRadioUI();
     return;
   }
+  djActive = false; djNightKey = null;
   enterPersonalRadio();
   for(var i = radioSegPos - 1; i >= 0; i--){
     if(radioSegments[i].kind === "anons" &&
        !(radioSegment.kind === "track" && i === radioSegPos - 1)){
-      loadRadioSegment(radioCycle, i, 0, null);
+      if(radioCycle === -2) loadSegmentList(radioSegments, i, 0, null, -2);
+      else loadRadioSegment(radioCycle, i, 0, null);
       return;
     }
   }
+  if(radioCycle === -2){ loadSegmentList(radioSegments, radioSegments.length - 2, 0, null, -2); return; }
   var segments = buildRadioSegments(radioCycle - 1);
   for(var j = segments.length - 1; j >= 0; j--){
     if(segments[j].kind === "anons"){
@@ -3660,6 +3950,7 @@ radioAudio.addEventListener("playing", function(){
 radioAudio.addEventListener("ended", function(){
   if(!radioStarted || !radioPlaying) return;
   if(newsActive){ endNewsSegment(); return; }
+  if(djActive && radioSynced){ syncRadioToTimeline(true); return; }
   if(radioSynced){
     var tl = radioTimelineAt(Date.now() / 1000);
     if(tl.cycle === radioCycle && tl.segPos === radioSegPos){
@@ -3680,6 +3971,7 @@ radioAudio.addEventListener("error", function(){
     setRadioStatus("Haber bülteni yüklenemedi, müzik akışı sürüyor.");
     return;
   }
+  if(djActive && radioSynced){ syncRadioToTimeline(true); return; }
   radioErrors++;
   if(radioErrors >= RADIO_TRACKS.length){
     radioPlaying = false;
@@ -4319,6 +4611,7 @@ updateJukeUI();
 updateTasUI();
 renderCcList();
 renderDunyaList();
+renderDjList();
 updateRadioUI();
 updateOyunUI();
 updateCurrentHost();
