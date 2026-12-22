@@ -183,6 +183,27 @@
   .live-widget.owner-visible{display:block;}
   .live-widget .cstrEmbed{max-width:100%;}
   .live-widget iframe{max-width:100%; border:0; border-radius:14px; display:block;}
+  /* Tek ses kuralı: başka bir bölüm çalarken canlı yayın
+     kutusunun üstü kapanır, PLAY'e basılamaz. */
+  .caster-wrap{position:relative;}
+  .caster-shield{
+    display:none; position:absolute; inset:0; z-index:5;
+    align-items:center; justify-content:center; text-align:center;
+    background:rgba(10,10,11,.82); border:1px solid rgba(255,51,71,.55);
+    border-radius:14px; padding:18px; cursor:pointer;
+    color:#ffc9ce; font-size:.95rem; font-weight:700; line-height:1.55;
+  }
+  .caster-shield.show{display:flex;}
+  .caster-release{
+    display:none; flex-wrap:wrap; align-items:center; gap:8px 12px;
+    margin-top:12px; color:#f5d9a0; font-size:.9rem; line-height:1.55;
+  }
+  .caster-release.show{display:flex;}
+  .caster-release button{
+    border:1px solid var(--border); background:var(--surface2); color:var(--text);
+    border-radius:999px; padding:8px 16px; font-size:.88rem; font-weight:700;
+  }
+  .caster-release button:active{transform:scale(.97);}
   .owner-logo{-webkit-user-select:none; user-select:none; touch-action:manipulation; -webkit-touch-callout:none;}
   .owner-bar{
     display:none; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 12px;
@@ -710,7 +731,7 @@
         </button>
       </div>
       <div class="radio-status" id="radioStatus" role="status" aria-live="polite"></div>
-      <p class="radio-note"><b>Radyoyu Aç</b>'a basın; akışa o anki yerinden katılırsınız, herkes aynı parçayı aynı yerinden dinler. Elif, Lale ve Cuma her parçayı sırayla anons eder, yaklaşık her 6 parçada bir hikaye veya fıkra bölümü, yaklaşık her 12 parçada bir Elif, Lale veya Cuma'nın ciddi istasyon tanıtımı olur, müzik durmadan sürer; döngü bitince sıra yeniden karışır. 07.00–22.00 arası her saat başında haber bülteni (12.00 ve 17.00'de 5 dakikalık uzun bülten, diğer saatlerde 2-3 dakika; Elif veya Lale) akışı kesip verilir; haber bitince müzik o anki yerinden sürer. 22.00–07.00 arası haber yoktur. Duraklatıp devam ederseniz akışın o anki yerine dönersiniz. <b>Sonraki</b> düğmesi veya ilerleme çubuğu kişisel dinlemeye geçirir; ortak akışa dönmek için durdurup tekrar <b>Radyoyu Aç</b>'a basın. Her gece <b>22.00–02.00</b> arasında akış <b>DJ Saati</b>'ne geçer. Canlı yayın başladığında canlı yayın kutusu burada kendiliğinden açılır.</p>
+      <p class="radio-note"><b>Radyoyu Aç</b>'a basın; akışa o anki yerinden katılırsınız, herkes aynı parçayı aynı yerinden dinler. Elif, Lale ve Cuma her parçayı sırayla anons eder, yaklaşık her 6 parçada bir hikaye veya fıkra bölümü, yaklaşık her 12 parçada bir Elif, Lale veya Cuma'nın ciddi istasyon tanıtımı olur, müzik durmadan sürer; döngü bitince sıra yeniden karışır. 07.00–22.00 arası her saat başında haber bülteni (12.00 ve 17.00'de 5 dakikalık uzun bülten, diğer saatlerde 2-3 dakika; Elif veya Lale) akışı kesip verilir; haber bitince müzik o anki yerinden sürer. 22.00–07.00 arası haber yoktur. Duraklatıp devam ederseniz akışın o anki yerine dönersiniz. <b>Sonraki</b> düğmesi veya ilerleme çubuğu kişisel dinlemeye geçirir; ortak akışa dönmek için durdurup tekrar <b>Radyoyu Aç</b>'a basın. Her gece <b>22.00–02.00</b> arasında akış <b>DJ Saati</b>'ne geçer. Canlı yayın başladığında canlı yayın kutusu burada kendiliğinden açılır. <b>Tek seferde tek ses çalar:</b> radyo, müzik bölümleri, hikaye, spiker anonsu veya canlı yayın çalarken başka bir bölüm başlatılamaz; önce çalanı duraklatmanız veya durdurmanız gerekir.</p>
     </div>
     <!-- Canlı yayın kutusu: yayın kapalıyken gizli, canlıda herkese açık;
          sahibi logoya 5 dokunuş + PIN ile her zaman görebilir -->
@@ -722,9 +743,18 @@
         <span id="ownerBarText">Bu kutuyu sadece sen görüyorsun.</span>
         <button id="ownerHideBtn" type="button">Kutuyu gizle</button>
       </div>
-      <div class="cstrEmbed" data-type="newStreamPlayer" data-publicToken="c99f075a-9845-4749-9053-f4edae7dc161" data-theme="dark" data-color="DD462B" data-channelId="" data-rendered="false">
+      <div class="caster-wrap">
+        <div class="cstrEmbed" data-type="newStreamPlayer" data-publicToken="c99f075a-9845-4749-9053-f4edae7dc161" data-theme="dark" data-color="DD462B" data-channelId="" data-rendered="false">
 <a href="https://www.caster.fm">Shoutcast Hosting</a> <a href="https://www.caster.fm">Stream Hosting</a> <a href="https://www.caster.fm">Radio Server Hosting</a></div>
-      <p class="live-fallback">Oynatıcı açılmazsa istasyon sayfasından dinleyebilirsiniz: <a href="https://vrijdagfm.ismyradio.com" target="_blank" rel="noopener">vrijdagfm.ismyradio.com</a></p>
+        <div class="caster-shield" id="casterShield" role="button" tabindex="0" aria-label="Canlı yayın şu an başlatılamaz">
+          <span id="casterShieldText">Önce çalanı durdurun: başka bir ses çalıyor, canlı yayın üstüne binmez. Çalanı duraklatıp tekrar deneyin.</span>
+        </div>
+      </div>
+      <div class="caster-release" id="casterRelease">
+        <span>Canlı yayın kutusu kullanıldı; başka bir ses başlatmadan önce canlı yayını kutudan durdurun, sonra düğmeye basın.</span>
+        <button id="casterReleaseBtn" type="button">Canlı yayın durdu, diğer sesleri aç</button>
+      </div>
+      <p class="live-fallback">Oynatıcı açılmazsa istasyon sayfasından dinleyebilirsiniz: <a href="https://vrijdagfm.ismyradio.com" target="_blank" rel="noopener" id="casterFallbackLink">vrijdagfm.ismyradio.com</a></p>
     </div>
   </section>
 
@@ -1621,25 +1651,82 @@ function showVoiceNotice(text, isError){
   document.body.classList.add("has-p-notice");
 }
 
-/* Tek ses kuralı: Radyoyu Aç ortak akışı çalarken başka bölüm
-   (hikaye, müzik listeleri, taş plak, oyun havaları, spiker
-   anonsu, arka fon, listeden kişisel parça) üstüne binemez;
-   başlatma engellenir ve dinleyiciye mesaj gösterilir. Akış
-   duraklatılır/durdurulursa diğer bölümler yine dinlenebilir.
-   Kişisel dinlemede (listeden parça) başka bölüm başlayınca
-   radyo duraklatılır; iki ses hiçbir durumda üst üste binmez. */
+/* Tek ses kuralı: tek seferde tek ses çalar. Bir bölüm
+   (Radyoyu Aç akışı/kişisel radyo, müzik listeleri, taş plak,
+   oyun havaları, hikaye, spiker anonsu, arka fon, canlı
+   yayın) çalarken başka bölüm başlatılamaz; başlatma
+   engellenir ve "Önce çalanı durdurun" uyarısı gösterilir.
+   Çalan duraklatılır/durdurulursa diğer bölümler dinlenebilir.
+   Aynı bölüm içinde parça/hikaye değiştirmek serbesttir;
+   hikaye ile arka fon müziği birlikte çalabilir (fon,
+   hikaye okunurken alttan çalmak içindir). Bölüm içi
+   kendiliğinden ilerleme (parça sonu, anons sonrası parça,
+   saat başı haber, DJ Saati) bu kurala takılmaz. */
+var casterAssumedPlaying = false; /* canlı yayın kutusu kullanıldı, çalıyor olabilir */
 function radioFlowPlaying(){
   return typeof radioPlaying !== "undefined" && radioPlaying &&
     typeof radioSynced !== "undefined" && radioSynced;
 }
+function activeAudioSource(except){
+  var allow = except == null ? [] : (Array.isArray(except) ? except : [except]);
+  function ok(id){ return allow.indexOf(id) === -1; }
+  if(ok("caster") && casterAssumedPlaying)
+    return { id:"caster", label:"Canlı yayın" };
+  if(ok("radio") && typeof radioPlaying !== "undefined" && radioPlaying)
+    return { id:"radio", label: radioFlowPlaying() ? "Radyo akışı" : "Radyo (kişisel dinleme)" };
+  if(ok("oyun") && typeof oyunPlaying !== "undefined" && oyunPlaying)
+    return { id:"oyun", label:"Oyun Havaları" };
+  if(ok("juke") && typeof jukePlaying !== "undefined" && jukePlaying)
+    return { id:"juke", label:"Telifsiz Müzikler" };
+  if(ok("tas") && typeof tasPlaying !== "undefined" && tasPlaying)
+    return { id:"tas", label:"Taş Plak" };
+  if(ok("story") && state.playing)
+    return { id:"story", label:(typeof introState !== "undefined" && introState)
+      ? "Spiker anonsu / hikaye" : "Hikaye" };
+  if(ok("announce") && typeof announcePlayingKey !== "undefined" && announcePlayingKey)
+    return { id:"announce", label:"Spiker anonsu" };
+  if(ok("bg") && state.musicOn)
+    return { id:"bg", label:"Arka fon müziği" };
+  return null;
+}
+function singleAudioWarning(src){
+  if(src.id === "caster")
+    return "Önce çalanı durdurun: canlı yayın çalıyor olabilir; " +
+      "iki ses üst üste binmesin diye bu bölüm başlatılmadı. " +
+      "Canlı yayını kutudan durdurup \u201CCanlı yayın durdu\u201D düğmesine basın.";
+  return "Önce çalanı durdurun: " + src.label + " çalıyor; " +
+    "iki ses üst üste binmesin diye bu bölüm başlatılmadı. " +
+    "Çalanı duraklatıp veya durdurup tekrar deneyin.";
+}
+function blockIfOtherAudio(except, setStatus){
+  var src = activeAudioSource(except);
+  if(!src) return false;
+  var msg = singleAudioWarning(src);
+  if(setStatus) setStatus(msg);
+  showVoiceNotice(msg, true);
+  syncCasterShield();
+  return true;
+}
 function blockIfRadioFlow(setStatus){
+  /* Ortak akış çalarken listeden kişisel parça da açılamaz;
+     akış duraklatılır/durdurulursa liste yine dinlenebilir. */
   if(!radioFlowPlaying()) return false;
-  var msg = "Radyo akışı çalıyor; iki ses üst üste binmesin diye " +
-    "bu bölüm başlatılmadı. Dinlemek için önce radyoyu " +
-    "duraklatın veya durdurun.";
+  var msg = singleAudioWarning({ id:"radio", label:"Radyo akışı" });
   if(setStatus) setStatus(msg);
   showVoiceNotice(msg, true);
   return true;
+}
+function syncCasterShield(){
+  var shield = $("casterShield");
+  if(!shield) return;
+  var src = activeAudioSource("caster");
+  shield.classList.toggle("show", !!src);
+  if(src){
+    $("casterShieldText").textContent = "Önce çalanı durdurun: " +
+      src.label + " çalıyor, canlı yayın üstüne binmez. " +
+      "Çalanı duraklatıp veya durdurup tekrar deneyin.";
+  }
+  $("casterRelease").classList.toggle("show", casterAssumedPlaying);
 }
 function computeSentWeights(st){
   /* Kayıtta önce başlık okunur; paylar karakter sayısına göredir. */
@@ -1684,7 +1771,7 @@ function playStory(id){
      tekrar basınca hikaye doğrudan başlar. */
   if(introState && introState.storyId === id){ pausePlayback(); return; }
   if(state.currentId === id && state.playing){ pausePlayback(); return; }
-  if(blockIfRadioFlow(null)) return;
+  if(blockIfOtherAudio(["story", "bg"], null)) return;
   showVoiceNotice("", false);
   pauseJukebox();
   pauseTasPlak();
@@ -1844,7 +1931,7 @@ function musicTick(){
   musicStep++;
 }
 function setMusic(on){
-  if(on && blockIfRadioFlow(null)){
+  if(on && blockIfOtherAudio(["bg", "story"], null)){
     var mb = $("musicToggle");
     mb.classList.remove("on"); mb.setAttribute("aria-pressed", "false");
     return;
@@ -1917,7 +2004,9 @@ function updateLiveBoxVisibility(){
   $("ownerHideBtn").textContent = liveBroadcastOn
     ? "Sahip görünümünü kapat" : "Kutuyu gizle";
   $("liveOnAirBanner").classList.toggle("show", liveBroadcastOn);
+  if(!visible) casterAssumedPlaying = false;
   if(visible) loadCasterEmbed();
+  syncCasterShield();
 }
 function showOwnerBox(remember){
   ownerRevealed = true;
@@ -2262,7 +2351,7 @@ function cancelIntro(){
 function announce(hostId, kind){
   var key = hostId + ":" + kind;
   if(announcePlayingKey === key){ stopAnnounce(); return; }
-  if(blockIfRadioFlow(function(m){
+  if(blockIfOtherAudio("announce", function(m){
     $("announceStatus-" + hostId).textContent = m;
   })) return;
   pauseJukebox();
@@ -2465,7 +2554,7 @@ function updateMediaSession(){
   }catch(e){}
 }
 function playTrack(i){
-  if(blockIfRadioFlow(setJukeStatus)) return;
+  if(blockIfOtherAudio("juke", setJukeStatus)) return;
   jukeIdx = ((i % TRACKS.length) + TRACKS.length) % TRACKS.length;
   mediaActive = "juke";
   /* Hikaye/anons/taş plak/radyo/arka fon ile aynı anda çalmasın */
@@ -2663,7 +2752,7 @@ function updateTasProgress(){
 }
 function setTasStatus(text){ $("tasStatus").textContent = text || ""; }
 function playTas(i){
-  if(blockIfRadioFlow(setTasStatus)) return;
+  if(blockIfOtherAudio("tas", setTasStatus)) return;
   tasIdx = ((i % TAS_TRACKS.length) + TAS_TRACKS.length) % TAS_TRACKS.length;
   mediaActive = "tas";
   /* Hikaye/anons/müzik listesi/radyo/arka fon ile aynı anda çalmasın */
@@ -3826,11 +3915,13 @@ function enterPersonalRadio(){
   }
 }
 function playRadio(){
+  if(blockIfOtherAudio("radio", setRadioStatus)) return;
   if(radioStarted && radioSegment){ resumeRadio(); return; }
   joinSyncedRadio();
 }
 function playRadioTrack(idx){
   if(blockIfRadioFlow(setRadioStatus)) return;
+  if(blockIfOtherAudio("radio", setRadioStatus)) return;
   if(idx >= DJ_OFFSET){
     var segs = [];
     DJ_TRACKS.forEach(function(t, i){
@@ -3933,6 +4024,7 @@ function stopRadio(){
 }
 function nextRadio(){
   if(!radioStarted){ playRadio(); return; }
+  if(!radioPlaying && blockIfOtherAudio("radio", setRadioStatus)) return;
   clearRadioWatchdog();
   if(newsActive){
     /* Haberden çıkıp kişisel dinlemeye geç: sıradaki parça,
@@ -3951,6 +4043,7 @@ function nextRadio(){
 }
 function prevRadio(){
   if(!radioStarted){ playRadio(); return; }
+  if(!radioPlaying && blockIfOtherAudio("radio", setRadioStatus)) return;
   clearRadioWatchdog();
   if(newsActive){
     var tl = radioTimelineAt(Date.now() / 1000);
@@ -4498,14 +4591,14 @@ function startOyunTrack(){
   updateOyunUI(); updateMediaSession();
 }
 function playOyunAt(i){
-  if(blockIfRadioFlow(setOyunStatus)) return;
+  if(blockIfOtherAudio("oyun", setOyunStatus)) return;
   oyunIdx = ((i % OYUN_TRACKS.length) + OYUN_TRACKS.length) % OYUN_TRACKS.length;
   oyunStarted = true;
   stopOtherAudioForOyun();
   startOyunAnnouncement();
 }
 function resumeOyun(){
-  if(blockIfRadioFlow(setOyunStatus)) return;
+  if(blockIfOtherAudio("oyun", setOyunStatus)) return;
   stopOtherAudioForOyun();
   mediaActive = "oyun";
   oyunPlaying = true;
@@ -4694,7 +4787,7 @@ setInterval(tickCountdown, 1000);
     if(except !== "oyun") pauseOyun();
     if(except !== "announce") stopAnnounce();
     if(except !== "story" && state.playing) pausePlayback();
-    if(except !== "radio" && except !== "story" && state.musicOn) setMusic(false);
+    if(except !== "story" && state.musicOn) setMusic(false);
     if(except !== "radio") pauseRadio();
   }
   storyAudio.addEventListener("play", function(){ others("story"); });
@@ -4704,18 +4797,59 @@ setInterval(tickCountdown, 1000);
   oyunAudio.addEventListener("play", function(){ others("oyun"); });
   radioAudio.addEventListener("play", function(){ others("radio"); });
   /* Canlı yayın (Caster) kutusu ayrı bir çerçevede çalar; içindeki
-     PLAY'e dokununca odak çerçeveye geçer, radyo akışı o anda
-     duraklatılır ki canlı yayınla üst üste binmesin. */
+     PLAY'e dokununca odak çerçeveye geçer. Başka bir bölüm
+     çalarken kutunun üstündeki kalkan dokunuşu engeller; kalkan
+     yokken kutu kullanılırsa canlı yayın çalıyor sayılır ve
+     dinleyici "Canlı yayın durdu" demeden başka bölüm açılmaz.
+     Yine de yerel bir ses çalıyorsa (yarış durumu) hepsi
+     duraklatılır ki iki ses üst üste binmesin. */
   window.addEventListener("blur", function(){
     var ae = document.activeElement;
     if(ae && ae.tagName === "IFRAME" &&
-       $("ownerLiveWidget").contains(ae) && radioPlaying){
-      pauseRadio();
-      setRadioStatus("Canlı yayın kutusuna dokundunuz; radyo akışı " +
-        "duraklatıldı, iki ses üst üste binmez. Devam Et'e basınca " +
-        "akışın o anki yerine dönersiniz.");
+       $("ownerLiveWidget").contains(ae)){
+      var wasPlaying = !!activeAudioSource("caster");
+      casterAssumedPlaying = true;
+      if(wasPlaying){
+        pauseJukebox();
+        pauseTasPlak();
+        pauseOyun();
+        stopAnnounce();
+        if(state.playing) pausePlayback();
+        if(state.musicOn) setMusic(false);
+        pauseRadio();
+        showVoiceNotice("Canlı yayın kutusuna dokundunuz; çalan bölüm " +
+          "duraklatıldı, iki ses üst üste binmez.", true);
+      }
+      syncCasterShield();
     }
   });
+  function casterShieldWarn(){
+    var src = activeAudioSource("caster");
+    syncCasterShield();
+    if(src) showVoiceNotice(singleAudioWarning(src), true);
+  }
+  $("casterShield").addEventListener("click", casterShieldWarn);
+  $("casterShield").addEventListener("keydown", function(e){
+    if(e.key === "Enter" || e.key === " "){ e.preventDefault(); casterShieldWarn(); }
+  });
+  $("casterFallbackLink").addEventListener("click", function(e){
+    var src = activeAudioSource("caster");
+    if(src){
+      e.preventDefault();
+      showVoiceNotice(singleAudioWarning(src), true);
+      syncCasterShield();
+      return;
+    }
+    casterAssumedPlaying = true;
+    syncCasterShield();
+  });
+  $("casterReleaseBtn").addEventListener("click", function(){
+    casterAssumedPlaying = false;
+    syncCasterShield();
+    showVoiceNotice("", false);
+  });
+  setInterval(syncCasterShield, 500);
+  syncCasterShield();
 })();
 
 /* ================= Otomatik başlatma (?autoplay=1) =================
@@ -4733,7 +4867,8 @@ setInterval(tickCountdown, 1000);
   var timer = null;
   function otherAudioPlaying(){
     return state.playing || jukePlaying || tasPlaying ||
-      oyunPlaying || !!announcePlayingKey;
+      oyunPlaying || !!announcePlayingKey || state.musicOn ||
+      casterAssumedPlaying;
   }
   function cleanup(started){
     radioAutoplayPending = false;
